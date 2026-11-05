@@ -4,6 +4,7 @@ Orders api: a service in the fictional sg-vul-app platform (Sourcegraph demo dat
 
 - Owner: `team-orders`
 - Version: 1.10.0
+- Release branch: `release/1.9`
 
 ## Build
 
